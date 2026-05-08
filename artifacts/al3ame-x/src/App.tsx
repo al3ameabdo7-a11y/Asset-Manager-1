@@ -12,6 +12,8 @@ import CreationSitesWebPage from "@/pages/CreationSitesWebPage";
 import DeveloppementApplicationsPage from "@/pages/DeveloppementApplicationsPage";
 import FlashDeblocagePage from "@/pages/FlashDeblocagePage";
 import SolutionsNumeriquesPage from "@/pages/SolutionsNumeriquesPage";
+import LogoDesignPage from "@/pages/LogoDesignPage";
+import CarteVisitePage from "@/pages/CarteVisitePage";
 import ContactPage from "@/pages/ContactPage";
 import AboutPage from "@/pages/AboutPage";
 
@@ -25,6 +27,8 @@ function Router() {
       <Route path="/developpement-applications" component={DeveloppementApplicationsPage} />
       <Route path="/flash-deblocage" component={FlashDeblocagePage} />
       <Route path="/solutions-numeriques" component={SolutionsNumeriquesPage} />
+      <Route path="/logo-design" component={LogoDesignPage} />
+      <Route path="/carte-visite" component={CarteVisitePage} />
       <Route path="/contact" component={ContactPage} />
       <Route path="/about" component={AboutPage} />
       <Route component={NotFound} />

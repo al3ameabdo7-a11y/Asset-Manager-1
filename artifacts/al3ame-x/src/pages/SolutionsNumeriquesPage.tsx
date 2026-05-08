@@ -43,6 +43,9 @@ export default function SolutionsNumeriquesPage() {
             <p className="mx-auto max-w-3xl text-xl leading-relaxed text-muted-foreground">
               نقدم استشارات متقدمة وحلولاً تقنية متكاملة تدفع عجلة التحول الرقمي لمؤسستك نحو المستقبل.
             </p>
+            <div className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-border shadow-[0_0_40px_rgba(56,189,248,0.15)]">
+              <img src="https://placehold.co/800x400/0f172a/38bdf8?text=الحلول+الرقمية+المهنية" alt="الحلول الرقمية المهنية" className="w-full object-cover" />
+            </div>
           </AnimatedSection>
         </div>
       </section>

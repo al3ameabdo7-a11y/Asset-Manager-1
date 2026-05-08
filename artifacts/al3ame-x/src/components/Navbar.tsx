@@ -9,6 +9,8 @@ const links = [
   { href: "/developpement-applications", label: "تطوير التطبيقات" },
   { href: "/flash-deblocage", label: "فتح الهواتف" },
   { href: "/solutions-numeriques", label: "الحلول الرقمية" },
+  { href: "/logo-design", label: "تصميم الشعارات" },
+  { href: "/carte-visite", label: "كارت فيزت" },
   { href: "/about", label: "من نحن" },
   { href: "/contact", label: "اتصل بنا" },
 ];

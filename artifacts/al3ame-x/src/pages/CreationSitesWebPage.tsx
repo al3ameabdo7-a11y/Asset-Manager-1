@@ -43,6 +43,9 @@ export default function CreationSitesWebPage() {
             <p className="mx-auto max-w-3xl text-xl leading-relaxed text-muted-foreground">
               نصمم ونطور مواقع إلكترونية مخصصة بأحدث التقنيات لنوفر لك حضوراً رقمياً قوياً يميزك عن منافسيك ويحقق أهدافك التجارية.
             </p>
+            <div className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-border shadow-[0_0_40px_rgba(56,189,248,0.15)]">
+              <img src="https://placehold.co/800x400/0f172a/38bdf8?text=إنشاء+مواقع+الويب" alt="إنشاء مواقع الويب" className="w-full object-cover" />
+            </div>
           </AnimatedSection>
         </div>
       </section>

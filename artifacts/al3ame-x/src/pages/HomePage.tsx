@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { Globe, Smartphone, Unlock, Cloud, ChevronLeft, Zap, Shield, Star, Users } from 'lucide-react';
+import { Globe, Smartphone, Unlock, Cloud, ChevronLeft, Zap, Shield, Star, Users, Palette, CreditCard } from 'lucide-react';
 import { AnimatedSection } from '@/components/AnimatedSection';
 import { ServiceCard3D } from '@/components/ServiceCard3D';
 
@@ -35,6 +35,18 @@ const services = [
     description: "حلول سحابية وأتمتة للعمليات لرفع كفاءة عملك وتأمين بياناتك.",
     icon: <Cloud className="h-6 w-6" />,
     href: "/solutions-numeriques",
+  },
+  {
+    title: "تصميم الشعارات",
+    description: "هوية بصرية فريدة ومخصصة لعلامتك التجارية تميزها وتجعلها لا تُنسى.",
+    icon: <Palette className="h-6 w-6" />,
+    href: "/logo-design",
+  },
+  {
+    title: "تصميم كارت فيزت",
+    description: "بطاقات أعمال رقمية ومطبوعة بتصميم عصري يترك انطباعاً دائماً.",
+    icon: <CreditCard className="h-6 w-6" />,
+    href: "/carte-visite",
   },
 ];
 
@@ -105,6 +117,16 @@ export default function HomePage() {
               <Link href="#services" className="flex h-14 items-center justify-center rounded-lg border border-border bg-card px-8 font-bold text-foreground transition-colors hover:border-primary/50 hover:bg-muted">
                 استكشف خدماتنا
               </Link>
+            </div>
+          </AnimatedSection>
+          
+          <AnimatedSection delay={0.8} className="mt-16 px-4">
+            <div className="mx-auto max-w-5xl overflow-hidden rounded-2xl border border-border/50 shadow-[0_0_60px_rgba(56,189,248,0.15)]">
+              <img
+                src="https://placehold.co/1200x500/0c1526/38bdf8?text=AL3AME-X+|+شريكك+الرقمي+الموثوق"
+                alt="AL3AME-X Digital Agency"
+                className="w-full object-cover"
+              />
             </div>
           </AnimatedSection>
         </div>
