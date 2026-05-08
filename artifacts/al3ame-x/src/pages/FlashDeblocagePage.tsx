@@ -44,7 +44,7 @@ export default function FlashDeblocagePage() {
               خدمات تقنية متخصصة لاستعادة حيوية هاتفك وحل جميع التعقيدات البرمجية باحترافية عالية.
             </p>
             <div className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-border shadow-[0_0_40px_rgba(56,189,248,0.15)]">
-              <img src="https://placehold.co/800x400/0f172a/38bdf8?text=فتح+وحل+مشاكل+الهواتف" alt="فتح وحل مشاكل الهواتف" className="w-full object-cover" />
+              <img src="/images/phone-repair.jpg" alt="فتح وحل مشاكل الهواتف" className="w-full object-cover" />
             </div>
           </AnimatedSection>
         </div>

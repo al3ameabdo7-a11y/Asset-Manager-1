@@ -55,7 +55,7 @@ export default function CarteVisitePage() {
             
             <div className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-2xl border border-border shadow-[0_0_40px_rgba(56,189,248,0.15)]">
               <img
-                src="https://placehold.co/800x400/0f172a/38bdf8?text=تصميم+كارت+فيزت+احترافي"
+                src="/images/carte-visite.png"
                 alt="تصميم كارت فيزت"
                 className="w-full object-cover"
               />
